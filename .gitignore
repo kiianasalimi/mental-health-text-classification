@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+.python-version
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
+*credentials*
+
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+
+data/interim/*
+!data/interim/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Models and large generated artifacts
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Caches and experiment trackers
+.cache/
+huggingface/
+wandb/
+mlruns/
+
+# Sensitive results
+results/private/
