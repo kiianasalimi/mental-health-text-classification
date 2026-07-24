@@ -1,0 +1,34 @@
+# Dataset configuration for Phase 0.
+#
+# Every field below marked REPLACE_WITH_* is a placeholder. Do not run the
+# data audit against these placeholders — fill in verified facts first.
+# Unknown provenance fields (source_url, license, citation) must remain
+# explicitly `null` until verified; never guess them.
+
+datasets:
+  development:
+    path: data/raw/REPLACE_WITH_REAL_FILENAME.csv
+    text_column: REPLACE_WITH_REAL_TEXT_COLUMN
+    label_column: REPLACE_WITH_REAL_LABEL_COLUMN
+    intended_role: development
+    source_url: null
+    license: null
+    citation: null
+
+  internal_test:
+    path: data/raw/REPLACE_WITH_REAL_FILENAME.csv
+    text_column: REPLACE_WITH_REAL_TEXT_COLUMN
+    label_column: REPLACE_WITH_REAL_LABEL_COLUMN
+    intended_role: internal_test
+    source_url: null
+    license: null
+    citation: null
+
+  external_test:
+    path: data/raw/REPLACE_WITH_REAL_FILENAME.csv
+    text_column: REPLACE_WITH_REAL_TEXT_COLUMN
+    label_column: REPLACE_WITH_REAL_LABEL_COLUMN
+    intended_role: external_test
+    source_url: null
+    license: null
+    citation: null
